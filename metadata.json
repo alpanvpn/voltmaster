@@ -1,0 +1,6 @@
+{
+  "name": "ВольтМастер",
+  "description": "Цифровой паспорт объекта для мастеров ремонта и инженерных систем: фото скрытых работ, материалы, смета и вечный QR-код на щиток.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

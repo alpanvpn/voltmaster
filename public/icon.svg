@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="22%" r="75%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#0B142C" stop-opacity="1" />
+      <stop offset="100%" stop-color="#050A18" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="boltGrad" x1="210" y1="115" x2="310" y2="395" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9FF4D" />
+      <stop offset="100%" stop-color="#84CC16" />
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="88" y1="88" x2="424" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)" />
+  <rect x="12" y="12" width="488" height="488" rx="102" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="4" />
+
+  <!-- QR Corner Finder Brackets -->
+  <path d="M108 176V132C108 118.745 118.745 108 132 108H176" stroke="url(#frameGrad)" stroke-width="20" stroke-linecap="round" />
+  <path d="M336 108H380C393.255 108 404 118.745 404 132V176" stroke="url(#frameGrad)" stroke-width="20" stroke-linecap="round" />
+  <path d="M404 336V380C404 393.255 393.255 404 380 404H336" stroke="url(#frameGrad)" stroke-width="20" stroke-linecap="round" />
+  <path d="M176 404H132C118.745 404 108 393.255 108 380V336" stroke="url(#frameGrad)" stroke-width="20" stroke-linecap="round" />
+
+  <!-- QR Micro Modules -->
+  <rect x="136" y="136" width="32" height="32" rx="8" fill="#60A5FA" fill-opacity="0.85" />
+  <rect x="344" y="136" width="32" height="32" rx="8" fill="#60A5FA" fill-opacity="0.85" />
+  <rect x="136" y="344" width="32" height="32" rx="8" fill="#60A5FA" fill-opacity="0.85" />
+  <rect x="344" y="344" width="32" height="32" rx="8" fill="#38BDF8" fill-opacity="0.65" />
+
+  <!-- Electric Volt Bolt -->
+  <path d="M278 118L182 270H252L230 394L334 236H262L278 118Z" fill="url(#boltGrad)" />
+</svg>

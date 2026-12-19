@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+    <rect width="1200" height="900" fill="#0B1220"/>
+    <rect x="60" y="60" width="1080" height="780" rx="28" fill="#131E34" stroke="#2D4168" stroke-width="4"/>
+    <rect x="190" y="110" width="820" height="680" rx="20" fill="#1E293B" stroke="#475569" stroke-width="5"/>
+    <rect x="230" y="150" width="740" height="600" rx="12" fill="#0F172A" stroke="#334155" stroke-width="3"/>
+    <rect x="260" y="210" width="680" height="18" fill="#64748B"/>
+    <rect x="275" y="170" width="90" height="110" rx="6" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+    <rect x="295" y="205" width="50" height="28" rx="4" fill="#DC2626"/>
+    <text x="320" y="266" fill="#0F172A" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">C32 Ввод</text>
+    <rect x="378" y="170" width="85" height="110" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+    <rect x="394" y="186" width="53" height="32" rx="4" fill="#020617"/>
+    <text x="420" y="208" fill="#38BDF8" font-family="monospace" font-size="18" font-weight="bold" text-anchor="middle">230V</text>
+    <text x="420" y="266" fill="#0F172A" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">РКН-63А</text>
+    <g>
+      <rect x="480" y="170" width="72" height="110" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+      <rect x="496" y="208" width="40" height="22" rx="3" fill="#2563EB"/>
+      <text x="516" y="266" fill="#0F172A" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">УЗО 40А</text>
+      <rect x="562" y="170" width="48" height="110" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+      <rect x="572" y="208" width="28" height="22" rx="3" fill="#0F172A"/>
+      <text x="586" y="266" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">C10</text>
+      <rect x="618" y="170" width="48" height="110" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+      <rect x="628" y="208" width="28" height="22" rx="3" fill="#0F172A"/>
+      <text x="642" y="266" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">C16</text>
+      <rect x="674" y="170" width="48" height="110" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+      <rect x="684" y="208" width="28" height="22" rx="3" fill="#0F172A"/>
+      <text x="698" y="266" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">C16</text>
+      <rect x="730" y="170" width="48" height="110" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+      <rect x="740" y="208" width="28" height="22" rx="3" fill="#0F172A"/>
+      <text x="754" y="266" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">C25</text>
+    </g>
+    <rect x="260" y="405" width="680" height="18" fill="#64748B"/>
+    <path d="M320 280 V340 H516 V365" stroke="#EF4444" stroke-width="6" stroke-linecap="round"/>
+    <path d="M420 280 V350 H642 V365" stroke="#3B82F6" stroke-width="6" stroke-linecap="round"/>
+    <path d="M880 160 V680" stroke="#FACC15" stroke-width="7" stroke-dasharray="10 6"/>
+    <rect x="840" y="655" width="90" height="30" rx="6" fill="#22C55E"/>
+    <text x="885" y="675" fill="#052E16" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle">PE Шина</text>
+    <rect x="260" y="560" width="520" height="120" rx="10" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+    <text x="290" y="605" fill="#E2E8F0" font-family="sans-serif" font-size="22" font-weight="bold">Щит распределительный 24 мод. · ABB / DEKraft</text>
+    <text x="290" y="642" fill="#94A3B8" font-family="monospace" font-size="16">Ввод: ВВГнг-LS 3x6 · Группы: 3x2.5 / 3x1.5 ГОСТ</text>
+  </svg>
